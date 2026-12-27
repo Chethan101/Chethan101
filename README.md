@@ -21,9 +21,9 @@ Open to **software development, backend and AI engineering** roles.
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[Nexus](https://github.com/Chethan101/multi-agent-chatbot)**<br>[Live site](https://nexus-zhdy.onrender.com) (access on request) | Multi-agent chatbot: a planner creates expert agents that work in parallel, a checker verifies them, and one answer comes back with sources. Simple answers take about 1 second instead of 10 to 18. | Python, LangChain, FastAPI, FAISS, Docker |
-| **[Copyright Protection](https://github.com/Chethan101/copyright-protection)** | Hides an invisible watermark in images and videos, records ownership in a smart contract and blocks copied uploads, including screenshots and crops | FastAPI, React, TypeScript, OpenCV, web3.py |
-| **[SecureReview](https://github.com/Chethan101/securereview)**<br>[Live site](https://securereview-fdxe.onrender.com) · [Example review](https://github.com/Chethan101/securereview-demo/pull/1) | Finds security problems in Python code and comments on the exact lines of a GitHub pull request | Python, FastAPI, PostgreSQL, React, TypeScript, GitHub App |
+| **[Nexus](https://github.com/Chethan101/multi-agent-chatbot)**<br>[Live site](https://nexus-zhdy.onrender.com) (access on request) | Multi-agent chatbot: a planner answers simple questions or starts 1 to 3 expert agents in parallel, and a checker reviews their notes. A fact checker then compares the answer with web pages and uploaded files, using a small language model that runs on the server's CPU. In a test on 12 answers it caught 20 of 27 planted errors, with 1 false alarm in 80 facts. | Python, LangChain, FastAPI, FAISS, ONNX, Docker |
+| **[SecureReview](https://github.com/Chethan101/securereview)**<br>[Live site](https://securereview-fdxe.onrender.com) · [Example review](https://github.com/Chethan101/securereview-demo/pull/1) | Follows user input through Python code to find SQL and command injection, hardcoded secrets, weak cryptography and unsafe deserialization. Its GitHub App comments on the risky lines of a pull request. | Python, FastAPI, PostgreSQL, React, Docker |
+| **[Copyright Protection](https://github.com/Chethan101/copyright-protection)** | Hides an invisible watermark in images and videos, records ownership in a smart contract and blocks copied uploads, including screenshots and crops. Covered by 180+ automated tests. | FastAPI, React, OpenCV, web3.py |
 | **[Gesture Control](https://github.com/Chethan101/gesture-control)** | Controls the mouse, scrolling, volume and slides with hand gestures in front of a webcam, without internet | Python, OpenCV, MediaPipe, JavaScript |
 
 The live sites run on a free plan, so the first visit can take up to a minute.
@@ -32,12 +32,12 @@ The live sites run on a free plan, so the first visit can take up to a minute.
 
 | Area | Tools |
 |---|---|
-| Languages | Python, Java, C++, C, JavaScript, TypeScript, SQL |
-| LLMs and agents | LangChain, LangGraph, MCP, RAG, FAISS, tool calling, structured outputs, prompt engineering |
-| Frontend, backend and databases | React, FastAPI, Django, Flask, REST APIs, SQLite, PostgreSQL |
-| Cloud, DevOps and tools | Docker, Kubernetes, AWS, Azure, Linux, CI/CD, Git, Postman |
-| Machine learning | PyTorch, scikit-learn, OpenCV, Pandas |
-| Core CS | Data structures and algorithms, OOP, DBMS, operating systems, system design |
+| Languages | Python, SQL, Java, C++ |
+| LLMs and agents | RAG, LangChain, LangGraph, MCP, FAISS, prompt engineering |
+| Backend | Django, FastAPI, REST APIs, SQLite |
+| DevOps and tools | Docker, Kubernetes, AWS, CI/CD, Linux, Git |
+| Machine learning | scikit-learn, Pandas, OpenCV |
+| Core CS | Data structures and algorithms, OOP, DBMS, operating systems |
 
 ## Education and certifications
 
